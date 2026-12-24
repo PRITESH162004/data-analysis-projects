@@ -1,13 +1,9 @@
 # Ecommerce Sale Dashboard
 
-## Description
+Created an interactive dashboard to track and analyze online sales data
 
-This project is a Power BI dashboard created to analyse Ecommerce sales data. The data contains order details, customer information, location, product categories, payment modes, sales amount, quantity and profit.
+Used complex parameters to drill down in a worksheet and customization using filters and slicers
 
-## Problem Statement
+Created connections, joined new tables, and created calculations to manipulate data and enable user-driven parameters for visualizations
 
-The raw sales data is available in different tables, but it is difficult to understand the overall business performance directly from it. There is a need for a clear dashboard to identify sales trends, profitable products, customer patterns and state-wise performance.
-
-## Purpose
-
-The purpose of this project is to convert raw ecommerce data into an interactive and easy-to-understand Power BI report. It helps to track sales amount, profit, quantity and average order value, along with analysing performance by month, category, sub-category, payment mode, customer and state.
+Used different types of customized visualizations (bar chart, pie chart, donut chart, clustered bar chart, scatter chart, line chart, area chart, map, slicers, etc)
