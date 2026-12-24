@@ -34,7 +34,7 @@ The Power BI report presents the data through an easy-to-read, dark-themed dashb
 | `projects/Projects/Details.csv` | 1,500 order-detail records with amount, profit, quantity, category, sub-category, and payment mode |
 | `projects/Projects/Ecommerce_Sales_Dashboard.pbix` | Interactive Power BI dashboard built from the two CSV files |
 | `projects/Projects/dark-gradient.jpg` | Background image used by the dashboard |
-| `projects/AI-generated projects/` | Folder reserved for future AI-generated analysis projects |
+| `AI-generated projects/` | Folder reserved for future AI-generated analysis projects |
 
 ## Data at a glance
 
