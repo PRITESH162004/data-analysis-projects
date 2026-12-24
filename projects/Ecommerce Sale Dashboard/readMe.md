@@ -1,8 +1,8 @@
-# Madhav Ecommerce Sale Dashboard
+# Ecommerce Sale Dashboard
 
 ## Description
 
-This project is a Power BI dashboard created to analyse Madhav ecommerce sales data. The data contains order details, customer information, location, product categories, payment modes, sales amount, quantity and profit.
+This project is a Power BI dashboard created to analyse Ecommerce sales data. The data contains order details, customer information, location, product categories, payment modes, sales amount, quantity and profit.
 
 ## Problem Statement
 
